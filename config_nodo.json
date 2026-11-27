@@ -1,0 +1,36 @@
+{
+    "nodos": {
+        "nodo_1": {
+            "ip": "127.0.0.1",
+            "puerto": 8001
+        },
+        "nodo_2": {
+            "ip": "127.0.0.1",
+            "puerto": 8002
+        },
+        "nodo_3": {
+            "ip": "127.0.0.1",
+            "puerto": 8003
+        },
+        "nodo_4": {
+            "ip": "127.0.0.1",
+            "puerto": 8004
+        },
+        "nodo_5": {
+            "ip": "127.0.0.1",
+            "puerto": 8005
+        }
+    },
+    "min_ack": 14,
+    "timeout_evento": 2.0,
+    "intervalo_latido": 2.0,
+    "timeout_latido": 6.0,
+    "disponibilidad_minima": {
+        "suma": 14,
+        "resta": 14,
+        "multiplicacion": 14,
+        "division": 14
+    },
+    "max_celulas_por_servicio": 20,
+    "espera_clon": 10.0
+}
